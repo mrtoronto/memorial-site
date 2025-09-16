@@ -1,0 +1,75 @@
+/* Basic, clean styles for a memorial page. Edit freely. */
+
+:root {
+  --bg: #0b1220;
+  --panel: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #94a3b8;
+  --link: #93c5fd;
+  --card: #0f172a;
+  --border: #1f2937;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; }
+h1 { font-size: 32px; }
+h2 { font-size: 24px; margin-top: 8px; }
+p { margin: 0 0 12px; }
+
+.placeholder { color: var(--accent); }
+.help-text { color: var(--muted); font-size: 14px; }
+
+.site-header {
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0));
+  border-bottom: 1px solid var(--border);
+}
+.site-title { margin: 0; padding-top: 20px; }
+.site-subtitle { color: var(--muted); margin: 4px 0 16px; }
+
+.hero { padding: 24px 0; }
+.hero-grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+.hero-photo { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+.hero-photo img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.hero-text { }
+.lead { font-size: 18px; }
+.details { list-style: none; padding: 0; margin: 12px 0 0; }
+.details li { margin: 4px 0; }
+
+.section { padding: 28px 0; }
+.section.alt { background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0)); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+.service { list-style: none; padding: 0; margin: 0; }
+.service li { margin: 8px 0; }
+
+.gallery { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 8px; }
+.gallery-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.gallery-item img { display: block; width: 100%; height: auto; }
+.gallery-item figcaption { font-size: 14px; color: var(--muted); padding: 8px 12px; border-top: 1px solid var(--border); }
+
+.button { display: inline-block; background: transparent; color: var(--link); border: 1px solid var(--link); padding: 8px 12px; border-radius: 8px; text-decoration: none; }
+.button:hover { background: rgba(147,197,253,0.08); }
+
+.site-footer { padding: 20px 0 40px; color: var(--muted); text-align: center; }
+
+@media (min-width: 720px) {
+  .hero-grid { grid-template-columns: 1fr 1.2fr; }
+  .gallery { grid-template-columns: repeat(3, 1fr); }
+}
+
+

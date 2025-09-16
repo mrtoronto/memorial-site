@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>In Loving Memory of [Full Name]</title>
+    <meta name="description" content="A memorial site honoring a beloved life.">
+
+    <!-- Social sharing -->
+    <meta property="og:title" content="In Loving Memory of [Full Name]">
+    <meta property="og:description" content="A memorial site honoring a beloved life.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/portrait.jpg">
+    <meta name="theme-color" content="#0f172a">
+
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="site-title">In Loving Memory of <span class="placeholder">[Full Name]</span></h1>
+        <p class="site-subtitle"><span class="placeholder">[Month Day, Year]</span> – <span class="placeholder">[Month Day, Year]</span></p>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-photo">
+            <!-- Replace portrait.jpg with a favorite photo placed in assets/images/ -->
+            <img src="assets/images/portrait.jpg" alt="Portrait of [Full Name]">
+            <p class="help-text">Place a photo at <code>assets/images/portrait.jpg</code> to show it here.</p>
+          </div>
+          <div class="hero-text">
+            <p class="lead placeholder">This space will hold a short sentence or two celebrating their life, character, and impact. Replace this text with your own words.</p>
+            <ul class="details">
+              <li><strong>Born:</strong> <span class="placeholder">[City, Country • Month Day, Year]</span></li>
+              <li><strong>Passed:</strong> <span class="placeholder">[City, Country • Month Day, Year]</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="obituary" class="section">
+        <div class="container">
+          <h2>Obituary</h2>
+          <p class="placeholder">Write the obituary here. Consider sharing a few paragraphs about their early years, passions, accomplishments, and the people they loved. You can keep this simple and personal.</p>
+          <p class="placeholder">Add additional paragraphs as needed. Everything on this page is static, so edits happen by changing this file and pushing to the repository.</p>
+        </div>
+      </section>
+
+      <section id="service" class="section alt">
+        <div class="container">
+          <h2>Service Details</h2>
+          <ul class="service">
+            <li><strong>Date</strong>: <span class="placeholder">[Month Day, Year]</span></li>
+            <li><strong>Time</strong>: <span class="placeholder">[Time and Timezone]</span></li>
+            <li><strong>Location</strong>: <span class="placeholder">[Venue Name, Street, City, State]</span></li>
+            <li><strong>Livestream</strong>: <a href="#" class="placeholder">[Add link or remove this line]</a></li>
+            <li><strong>Donations</strong>: <a href="#" class="placeholder">[Charity link or remove this line]</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="gallery" class="section">
+        <div class="container">
+          <h2>Photo Gallery</h2>
+          <p class="help-text">Place images in <code>assets/images/</code> and update the image list below. Suggested names: <code>gallery-1.jpg</code>, <code>gallery-2.jpg</code>, etc.</p>
+          <div class="gallery">
+            <!-- Replace or duplicate the figure blocks below as needed -->
+            <figure class="gallery-item">
+              <img src="assets/images/gallery-1.jpg" alt="[Caption for photo 1]">
+              <figcaption class="placeholder">[Caption for photo 1]</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/gallery-2.jpg" alt="[Caption for photo 2]">
+              <figcaption class="placeholder">[Caption for photo 2]</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/images/gallery-3.jpg" alt="[Caption for photo 3]">
+              <figcaption class="placeholder">[Caption for photo 3]</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="memories" class="section alt">
+        <div class="container">
+          <h2>Share a Memory</h2>
+          <p class="placeholder">If you'd like to collect messages, you can link to a Google Form or an email address. Replace the link below with your preferred method.</p>
+          <p><a href="#" class="button placeholder">Share a memory</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> In loving memory of <span class="placeholder">[First Name]</span>. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const y = document.getElementById('year');
+      if (y) { y.textContent = new Date().getFullYear(); }
+    </script>
+  </body>
+  </html>
+
+
